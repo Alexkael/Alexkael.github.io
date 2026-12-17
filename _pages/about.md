@@ -262,7 +262,7 @@ I am pleased to announce multiple openings for PhD and post-doctoral positions f
 - Jingxiao Li (PhD candidate at Macau since 09/2026)
 - Zekang Wang (PhD candidate at Macau since 09/2026)
 - Hongyi Zhang (Master Student at Macau since 09/2026)
-- Yuchen Liu (Master Student at Macau since 09/2026)
+- Jiangyu Huang (Master Student at Macau since 11/2026)
 
 
 # Academic Service

@@ -30,6 +30,7 @@ Currently, our research interests include, but are not limited to:
 I am pleased to announce multiple openings for PhD and post-doctoral positions for the 2027/28 academic year. If you are interested in these opportunities or would like to discuss potential collaborations, please don't hesitate to contact me at gaojiejin at um dot edu dot mo.
 
 # Recent News
+- (12/2026) Four papers accepted to ICLR 2027, congrats to all coauthors.
 - (11/2026) Give an invited talk at Northeastern University London.
 - (09/2026) Two papers accepted to NeurIPS 2026, congrats to all coauthors.
 - (08/2026) I will be serving as an Area Chair for ICLR 2027.
@@ -237,7 +238,7 @@ I am pleased to announce multiple openings for PhD and post-doctoral positions f
 
 # Supervised Students (as Primary Supervisor)
 - Xinyu Li (PhD candidate at Exeter since 02/2026)  
-  Published: ICML 2026, EMNLP 2026 (Findings)  
+  Published: ICML 2026, EMNLP 2026 (Findings), ICLR 2027  
 - Jingxiao Li (PhD candidate at Macau since 09/2026)
 - Zekang Wang (PhD candidate at Macau since 09/2026)
 - Hongyi Zhang (Master Student at Macau since 09/2026)

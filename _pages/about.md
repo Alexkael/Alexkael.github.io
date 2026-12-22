@@ -74,7 +74,7 @@ I am pleased to announce multiple openings for PhD and post-doctoral positions f
 ## 2027
 
 1. **Towards Robust Reasoning Trajectories: Certifying Chain-of-Thought Prefix Stability under Local Perturbations**  
-   Shuaitong Liu, **Gaojie Jin**, Lijia Yu  
+   Shuaitong Liu, **Gaojie Jin✉️**, Lijia Yu  
    *International Conference on Learning Representations (ICLR), 2027.*
 
 2. **When Random Number Choices Break Confidence: Restoring Reliability in LLM Judgment Guarantee**  

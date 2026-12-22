@@ -71,23 +71,6 @@ I am pleased to announce multiple openings for PhD and post-doctoral positions f
   
 # Publications
 
-## 2027
-
-1. **Towards Robust Reasoning Trajectories: Certifying Chain-of-Thought Prefix Stability under Local Perturbations**  
-   Shuaitong Liu, **Gaojie Jin✉️**, Lijia Yu  
-   *International Conference on Learning Representations (ICLR), 2027.*
-
-2. **When Random Number Choices Break Confidence: Restoring Reliability in LLM Judgment Guarantee**  
-   Xinyu Li, Ronghui Mu, ZEYU FU, Tianjin Huang, Andrew Howes, **Gaojie Jin✉️**  
-   *International Conference on Learning Representations (ICLR), 2027.*
-
-3. **When Do LLM Judges Favor Themselves? Dissociating Self-Recognition from Self-Preference**  
-   Zixia Wang, **Gaojie Jin✉️**, Tianjin Huang, Jia Hu, Ronghui Mu  
-   *International Conference on Learning Representations (ICLR), 2027.*
-
-4. **SURVEYOR: Training-Free Decomposition for Long-Range Latent World-Model Planning**  
-   Hasaan Ahmad, **Gaojie Jin**, ZEYU FU, Si-Yuan Lu, Lu Yin, Lu Liu, Tianjin Huang  
-   *International Conference on Learning Representations (ICLR), 2027.*
 
 
 ## 2026

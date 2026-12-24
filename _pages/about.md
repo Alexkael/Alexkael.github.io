@@ -27,6 +27,8 @@ Currently, our research interests include, but are not limited to:
 
 - Efficiency Robustness of GenAI: Building empirical and theoretical foundations to analyse and mitigate vulnerabilities in reasoning efficiency. [[ICML26b](https://arxiv.org/pdf/2605.08876),[AAAI26](https://ojs.aaai.org/index.php/AAAI/article/view/40486)]
 
+- How Can Humans Remain in Control of Systems More Intelligent Than Themselves?
+
 I am pleased to announce multiple openings for PhD and post-doctoral positions for the 2027/28 academic year. If you are interested in these opportunities or would like to discuss potential collaborations, please don't hesitate to contact me at gaojiejin at um dot edu dot mo.
 
 # Recent News
